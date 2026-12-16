@@ -4,6 +4,9 @@ class Solution(object):
         :type nums: List[int]
         :rtype: str
         """
+
+
+        """
         str_nums=[]
         for num in nums:
             str_nums.append(str(num))
@@ -18,6 +21,16 @@ class Solution(object):
         for s in str_nums:
             result+=s
         return result
+        """
+
+        num=list(map(str,nums))
+        num.sort(key=lambda x:x*10,reverse=True)
+        ans="".join(num)
+        if ans[0]=="0":
+            return "0"
+        else:
+            return ans
+
 
 
 
