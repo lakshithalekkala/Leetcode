@@ -1,0 +1,17 @@
+class Solution(object):
+    def calPoints(self, operations):
+        """
+        :type operations: List[str]
+        :rtype: int
+        """
+        s=[]
+        for op in operations:
+            if op=="+":
+                s.append(s[-1]+s[-2])
+            elif op=="D":
+                s.append(2*s[-1])
+            elif op=="C":
+                s.pop()
+            else:
+                s.append(int(op))
+        return sum(s)
