@@ -4,6 +4,8 @@ class Solution(object):
         :type x: int
         :rtype: bool
         """
+
+        """
         rev=0
         temp=x
         while temp>0:
@@ -14,3 +16,9 @@ class Solution(object):
             return True
         else:
             return False
+        """
+        x=str(x)
+        if x==x[::-1]:
+            return True
+        return False
+
